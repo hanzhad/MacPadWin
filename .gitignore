@@ -1,0 +1,20 @@
+# Build outputs
+bin/
+obj/
+publish/
+dist/
+*.user
+*.suo
+.vs/
+
+# Temporary driver archive & test artifacts
+*.zip
+TestResults/
+*.trx
+*.coverage
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini

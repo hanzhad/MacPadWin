@@ -1,0 +1,47 @@
+﻿{
+    "driverName":  "MagicTrackpad2ForWindows",
+    "upstreamRepository":  "https://github.com/vitoplantamura/MagicTrackpad2ForWindows",
+    "version":  "v2.3",
+    "assetName":  "MT2FW11-amd64-20261111-MSSigned.zip",
+    "downloadUrl":  "https://github.com/vitoplantamura/MagicTrackpad2ForWindows/releases/download/v2.3/MT2FW11-amd64-20261111-MSSigned.zip",
+    "zipSha256":  "cbcc67302e03b83733a3c4e42b1667e6ae3bfe333b33879cde2f4115a6608121",
+    "fetchedAtUtc":  "2026-12-14T11:35:29Z",
+    "files":  [
+                  {
+                      "name":  "AmtPtpDevice.inf",
+                      "relativePath":  "AMD64/AmtPtpDevice.inf",
+                      "sizeBytes":  6462,
+                      "sha256":  "1194ecd4904be32564457549976f7753b5c353aa0ef86cf4a9bac1e26089f58e",
+                      "signatureStatus":  null,
+                      "signerSubject":  null,
+                      "signerThumbprint":  null
+                  },
+                  {
+                      "name":  "amtptpdevice.cat",
+                      "relativePath":  "AMD64/amtptpdevice.cat",
+                      "sizeBytes":  15678,
+                      "sha256":  "f3f370752baa3835b21966295a24ed7034aa82ba80c02af3bf641bce8c72d6ce",
+                      "signatureStatus":  "Valid",
+                      "signerSubject":  "CN=Microsoft Windows Hardware Compatibility Publisher, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+                      "signerThumbprint":  "6022340C9F4CB00307DF8DB036D392ADAC766212"
+                  },
+                  {
+                      "name":  "AmtPtpDeviceUsbUm.dll",
+                      "relativePath":  "AMD64/AmtPtpDeviceUsbUm.dll",
+                      "sizeBytes":  72008,
+                      "sha256":  "4aa81968246159a8e190ae3ec00aff7540a4f48aa18b7e6bc3620c6e49a511d0",
+                      "signatureStatus":  "Valid",
+                      "signerSubject":  "CN=Microsoft Windows Hardware Compatibility Publisher, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+                      "signerThumbprint":  "6022340C9F4CB00307DF8DB036D392ADAC766212"
+                  },
+                  {
+                      "name":  "AmtPtpHidFilter.sys",
+                      "relativePath":  "AMD64/AmtPtpHidFilter.sys",
+                      "sizeBytes":  59688,
+                      "sha256":  "ee31c9a6dc6226f96bee845b5b3a7f0e4f29175636afd2c6c13fe333b957e0f5",
+                      "signatureStatus":  "Valid",
+                      "signerSubject":  "CN=Microsoft Windows Hardware Compatibility Publisher, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+                      "signerThumbprint":  "6022340C9F4CB00307DF8DB036D392ADAC766212"
+                  }
+              ]
+}
